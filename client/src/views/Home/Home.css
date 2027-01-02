@@ -1,0 +1,107 @@
+.home-page {
+  min-height: 100vh;
+  background: #f4f7f5;
+  color: #234b37;
+}
+
+.home-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 7%;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.home-navbar h2 {
+  margin: 0;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #234b37;
+  font-weight: 600;
+}
+
+.nav-btn,
+.explore-btn {
+  background: #234b37;
+  color: white !important;
+  padding: 11px 20px;
+  border-radius: 6px;
+}
+
+.hero-section {
+  min-height: 380px;
+  display: flex;
+  align-items: center;
+  padding: 40px 8%;
+  background: #e1eee5;
+}
+
+.hero-section h1 {
+  font-size: 42px;
+  max-width: 600px;
+}
+
+.hero-section p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.explore-btn {
+  text-decoration: none;
+  display: inline-block;
+}
+
+.category-section {
+  padding: 45px 8%;
+  text-align: center;
+}
+
+.category-cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+
+.category-card {
+  background: white;
+  width: 260px;
+  padding: 30px 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
+
+footer {
+  background: #234b37;
+  color: white;
+  text-align: center;
+  padding: 18px;
+}
+
+@media (max-width: 600px) {
+  .home-navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links {
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero-section h1 {
+    font-size: 30px;
+  }
+}
